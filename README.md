@@ -65,7 +65,7 @@ Para atuar em um projeto, forneça o repositório/revisão, módulo, objetivo ve
 - Não amplie nem reduza o escopo por conta própria. Devolva perguntas específicas quando uma regra impedir uma decisão. Não invente evidência.
 - Cada profissional pode usar seu agente isoladamente. A integração entre módulos compara contrato, versões e resultados dos dois lados.
 
-O [catálogo de bugs](docs/BUGS.md) traz exemplos por nível. As [referências](docs/REFERENCIAS.md) orientam a consulta de literatura e documentação oficial de cada stack.
+O [catálogo de bugs](docs/BUGS.md) traz exemplos por nível. As [referências](docs/REFERENCIAS.md) orientam a consulta de literatura e documentação oficial de cada stack. A [proveniência](docs/PROVENIENCIA.md) mostra o que foi preservado dos quatro agentes originais e o que foi acrescentado.
 
 ## Modelo de caso manual
 
