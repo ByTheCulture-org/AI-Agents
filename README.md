@@ -47,3 +47,6 @@ Consulte docs/REFERENCIAS.md para fontes e documentação oficial, docs/PROVENIE
 ## Solicitações mínimas
 
 Informe módulo, revisão, fonte da regra, ambiente, escopo e entrega desejada. Para automação, informe também a ferramenta. Se algum dado necessário faltar, o agente deve perguntar e aguardar antes da decisão dependente.
+## Garantia da qualidade ao longo do ciclo
+
+A skill `assure-software-quality-process` complementa os 15 agentes: estabelece objetivo e responsáveis, planeja atividades, acompanha desvios, registra execução e sustenta conclusões com evidências. Preserva os métodos, etapas e quinze categorias existentes. A orientação foi elaborada a partir da descrição pública da IEEE 730-2026; não declara conformidade integral com a norma nem incorpora o texto do PDF licenciado.
