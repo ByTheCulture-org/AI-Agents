@@ -1,52 +1,157 @@
-# Agentes de IA para desenvolvimento e qualidade
+# AI Agents — Guia de desenvolvimento e qualidade de software
 
-Projeto orientado à qualidade de software com **15 agentes Codex** e skills compartilhadas. A arquitetura reduz repetição: cada TOML define papel e especialidade, enquanto métodos, regras e fluxos ficam em .agents/skills e são carregados somente quando necessários.
+**By The Culture · Guia de leitura**
 
-## Agentes
+AI Agents reúne perfis de IA para analisar requisitos, desenvolver, revisar e testar software destinado a pessoas. A equipe usa os agentes para produzir artefatos, executar verificações autorizadas e reunir evidências. As decisões sobre regras de negócio, prioridade, aceite e certificação cabem aos responsáveis humanos.
 
-| Grupo | Agentes |
+Revisão de referência dos agentes — [`f87cb086c2f0a26a945cad513bcc5d3d9df3f0ed`](https://github.com/ByTheCulture-org/AI-Agents/commit/f87cb086c2f0a26a945cad513bcc5d3d9df3f0ed).
+
+## Arquitetura do conhecimento compartilhado
+
+```mermaid
+flowchart TB
+    A["Base comum de engenharia de software"]
+    A --> B["Requisitos e regras de negócio<br/>(1 agente)"]
+    A --> C["Projeto e desenvolvimento<br/>(7 agentes)"]
+    A --> D["Banco de dados<br/>(5 agentes)"]
+    A --> E["Qualidade e testes<br/>(2 agentes)"]
+    B --> F["15 agentes especializados"]
+    C --> F
+    D --> F
+    E --> F
+    F --- G["7 skills compartilhadas<br/>Referências consultadas conforme a tarefa"]
+```
+
+Cada perfil define uma especialidade e utiliza a governança comum, a skill da área e as referências pertinentes à tarefa. A skill de garantia da qualidade acompanha escopo, desvios, evidências e decisões ao longo do ciclo.
+
+## Como usar em um projeto
+
+1. Copie `.codex/agents/` e `.agents/skills/` para a raiz do projeto de destino, preservando as pastas `references/`.
+
+2. Abra o projeto no Codex e indique agente, módulo, revisão, fontes aprovadas, ambiente e entrega. Para automação, informe a ferramenta.
+
+3. Diga se o pedido é de inspeção, elaboração, implementação ou execução. Confirme o ambiente e os efeitos autorizados.
+
+4. Ao receber o resultado, confira o vínculo entre regra aprovada, caso, resultado observado e evidência.
+
+## Agentes e exemplos de pedidos
+
+| Agente | Exemplo de pedido |
 |---|---|
-| Requisitos | po_requisitos |
-| Qualidade manual | qa_myers |
-| Automação | qa_automacao |
-| Desenvolvimento | delphi_fullstack, java_fullstack, typescript_fullstack, python_fullstack, php_fullstack, dotnet_fullstack, react_native |
-| Banco de dados | oracle_db, sqlserver_db, postgresql_db, mysql_mariadb_db, mongodb_db |
+| `po_requisitos` | Compare a regra de cancelamento com o contrato e registre conflitos e critérios verificáveis. |
+| `qa_myers` | Projete o smoke de reservas e casos manuais com massa, passos e esperados. |
+| `qa_automacao` | Inspecione os casos aprovados e implemente a suíte Playwright na versão confirmada. |
+| `delphi_fullstack` | Revise a importação Delphi e as conversões do adaptador legado. |
+| `java_fullstack` | Audite transações do serviço Java e escreva os testes de integração solicitados. |
+| `typescript_fullstack` | Compare a validação TypeScript do formulário com o contrato da API. |
+| `python_fullstack` | Revise processamento de lotes e cubra os reenvios previstos no contrato. |
+| `php_fullstack` | Inspecione as validações PHP do cadastro e o efeito na persistência. |
+| `dotnet_fullstack` | Revise a fronteira transacional do serviço .NET e teste o rollback previsto. |
+| `react_native` | Compare estados da tela mobile com as respostas do backend. |
+| `oracle_db` | Revise constraints, PL/SQL e transações da gravação. |
+| `sqlserver_db` | Inspecione a procedure e o isolamento de atualizações concorrentes. |
+| `postgresql_db` | Revise a migração e verifique integridade e rollback. |
+| `mysql_mariadb_db` | Confira chaves, collation e preservação dos dados. |
+| `mongodb_db` | Revise índices e consistência das gravações conforme a regra de unicidade. |
 
-## Skills ligadas aos agentes
+## As sete skills
 
-| Skill | Responsabilidade |
-|---|---|
-| govern-software-quality | Fontes, taxonomia, métodos, dados, quinze categorias, smoke, regressão e não suposição |
-| analyze-software-requirements | Inspeção de requisitos e regras de negócio |
-| audit-software-development | Auditoria de código, unidade, integração e legado |
-| validate-databases | Integridade, transações, concorrência, desempenho e recuperação |
-| design-manual-software-tests | Plano, cenário, caso manual, evidência e relatório |
-| automate-software-tests | Inspeção documental e automação Web, mobile, API e performance |
+- `govern-software-quality` — fontes, taxonomia, métodos, categorias e regra de não suposição.
 
-## Instalação no projeto
+- `analyze-software-requirements` — requisitos, contratos, dados, estados e objetivos.
 
-Copie .codex/agents e .agents/skills para a raiz do projeto que utilizará os agentes. Os TOML dependem das skills desta distribuição; não copie apenas um TOML sem as skills citadas nele.
+- `audit-software-development` — código, unidade, integração e legado.
 
-## Regras centrais
+- `validate-databases` — integridade, transações, concorrência e recuperação.
 
-- Myers, Pressman e Sommerville são fontes metodológicas primárias.
-- O livro Dominando a Prática de Teste de Software é a fonte prática autorizada do projeto.
-- Barry Boehm pode complementar risco e economia.
-- ISTQB e BSTQB são proibidos.
-- Não inventar nem presumir nenhuma informação.
-- Usar "métodos", "abordagens", "etapas", "categorias" e "estratégias" conforme a taxonomia.
-- Caixa cinza é solução de desenvolvimento, não abordagem de teste.
-- O agente de desenvolvimento audita código e cria testes unitários e de integração quando solicitado.
-- O agente manual cria documentação de testes.
-- O agente de automação primeiro compara requisitos e documentos de teste; depois automatiza com a ferramenta informada pelo usuário.
-- Sem ferramenta informada, perguntar.
-- Continuar toda verificação independente viável após falha ou showstopper.
+- `design-manual-software-tests` — plano, cenário, casos manuais e evidências.
 
-Consulte docs/REFERENCIAS.md para fontes e documentação oficial, docs/PROVENIENCIA.md para a evolução da arquitetura e docs/BUGS.md para o catálogo de defeitos.
+- `automate-software-tests` — inspeção documental e automação na ferramenta confirmada.
 
-## Solicitações mínimas
+- `assure-software-quality-process` — acompanhamento da qualidade e registro de decisões.
 
-Informe módulo, revisão, fonte da regra, ambiente, escopo e entrega desejada. Para automação, informe também a ferramenta. Se algum dado necessário faltar, o agente deve perguntar e aguardar antes da decisão dependente.
-## Garantia da qualidade ao longo do ciclo
+## Métodos e regras de QA
 
-A skill `assure-software-quality-process` complementa os 15 agentes: estabelece objetivo e responsáveis, planeja atividades, acompanha desvios, registra execução e sustenta conclusões com evidências. Preserva os métodos, etapas e quinze categorias existentes. A orientação foi elaborada a partir da descrição pública da IEEE 730-2026; não declara conformidade integral com a norma nem incorpora o texto do PDF licenciado.
+Use requisitos e contratos aprovados para estabelecer os resultados esperados. Se faltar um critério, limite, dado, ambiente ou SLA, formule a pergunta e avance nas verificações independentes. A taxonomia distingue métodos, abordagens, etapas, categorias e estratégias. Caixa-preta e caixa-branca são abordagens. Unidade, integração, função e sistema são etapas. Caixa cinza, no projeto, designa uma solução de integração ou desenvolvimento com acesso parcial ao código.
+
+- **Particionamento equivalente (PE).** Separe classes válidas e inválidas e escolha representantes de cada comportamento.
+
+- **Análise do valor limite (AVL) numérico.** Confirme extremos, inclusividade e menor passo. Para inteiros de 18 a 65 inclusive, um exemplo é 17, 18, 19, 40, 64, 65 e 66.
+
+- **AVL não numérico.** Use classes de equivalência e dados reais de frequência, quando disponíveis. Considere vazio, nulo, espaços, formatos e caracteres conforme o domínio.
+
+- **Causa e efeito e tabela de decisão.** Relacione condições e efeitos, verifique combinações e encaminhe lacunas para decisão.
+
+- **Adivinhação de erros.** Use histórico e evidências para investigar hipóteses. Vincule o esperado à regra aprovada.
+
+## Quinze categorias de teste de sistema
+
+1. Implementação das funcionalidades
+
+2. Performance ou desempenho
+
+3. Carga ou volume
+
+4. Stress
+
+5. Armazenamento
+
+6. Instalação
+
+7. Configuração
+
+8. Compatibilidade e conversão
+
+9. Manutenção e suporte
+
+10. Confiabilidade
+
+11. Recuperação
+
+12. Procedimentos
+
+13. Segurança
+
+14. Usabilidade
+
+15. Documentação
+
+Para cada categoria, registre objetivo, fonte, aplicabilidade, risco, método, ambiente, dados, evidência e responsável. Compare desempenho a metas aprovadas. Para carga, considere concorrência e volume acumulado. Automatize stress em ambiente controlado e autorizado, observando degradação, efeitos sobre transações, alertas e recuperação.
+
+## Da inspeção à regressão
+
+1. **Inspecione** requisitos, critérios, casos, dados e esperados antes de automatizar. Diferencie incoerência documental de falha observada no produto.
+
+2. **Execute o smoke** de ponta a ponta após a liberação e no início da regressão, quando aplicável. Registre o último passo válido e continue os casos independentes.
+
+3. **Documente os testes manuais** com pré-condições, massa, passos, esperados, pós-condições e limpeza. Para automação, confirme ferramenta e versão, ligue cada asserção à regra e mantenha dados reproduzíveis.
+
+4. **Reteste as correções** e retome casos bloqueados. Execute a regressão impactada e amplie a cobertura conforme as dependências.
+
+**Rastreabilidade** — fonte aprovada → regra → risco → método → cenário → caso → dado e passo → esperado → observado → evidência.
+
+## Evidências, prioridades e certificação
+
+Registre revisão, ambiente, data, passo, esperado, observado e evidência. Consolide cada caso como aprovado, reprovado, bloqueado ou não executado. Um defeito requer discrepância observada e esperado sustentado por fonte aprovada.
+
+**GUT/Tilt.** A revisão consultada não documenta escala, cálculo ou tratamento de empates para GUT, nem uma definição operacional de Tilt. Use a definição aprovada do projeto quando fornecida. Até lá, registre impacto, evidência e a decisão pendente.
+
+**Certificação de plataforma.** Confirme programa, autoridade, critérios, revisão e evidências exigidas. Relacione cada critério à verificação, ao desvio e ao parecer formal. A documentação do pacote não comprova certificação ou conformidade.
+
+## Referências
+
+- Myers, Sandler e Badgett, *The Art of Software Testing*. Métodos, casos e categorias de sistema. [Wiley](https://onlinelibrary.wiley.com/book/10.1002/9781119202486)
+
+- Pressman e Maxim, *Software Engineering: A Practitioner's Approach*. Engenharia, arquitetura, revisões e integração. [McGraw Hill](https://www.mheducation.com/highered/product/Software-Engineering-A-Practitioners-Approach-Pressman.html)
+
+- Sommerville, *Software Engineering*. Requisitos, validação, manutenção e confiabilidade. [Pearson](https://www.pearson.com/en-us/subject-catalog/p/software-engineering-theory-and-practice/P200000003258/9780137503148)
+
+- Boehm, *A Spiral Model of Software Development and Enhancement*. Complemento para decisões orientadas a risco. [IEEE Computer](https://doi.org/10.1109/2.59)
+
+- Rodolpho Dutra, *Dominando a Prática de Teste de Software*. Referência própria para aplicação prática, terminologia, documentação, AVL não numérico e TIUT. [Fontes do projeto](https://github.com/ByTheCulture-org/AI-Agents/blob/f87cb086c2f0a26a945cad513bcc5d3d9df3f0ed/docs/REFERENCIAS.md)
+
+- IEEE 730-2026. A descrição pública orienta a skill de garantia da qualidade. [IEEE Standards Association](https://standards.ieee.org/ieee/730/10854/)
+
+O projeto exclui ISTQB, BSTQB e derivados da base metodológica. Consulte a documentação oficial da versão confirmada para sintaxe, APIs e execução. Ao pedir uma atividade à IA, forneça os perfis, as skills e as fontes aprovadas do produto. Consulte também [a proveniência do projeto](docs/PROVENIENCIA.md) e [o catálogo de exemplos de defeitos](docs/BUGS.md).
+
+
