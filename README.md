@@ -154,4 +154,6 @@ Registre revisão, ambiente, data, passo, esperado, observado e evidência. Cons
 
 O projeto exclui ISTQB, BSTQB e derivados da base metodológica. Consulte a documentação oficial da versão confirmada para sintaxe, APIs e execução. Ao pedir uma atividade à IA, forneça os perfis, as skills e as fontes aprovadas do produto. Consulte também [a proveniência do projeto](docs/PROVENIENCIA.md) e [o catálogo de exemplos de defeitos](docs/BUGS.md).
 
+## Como o Codex escolhe o modelo
 
+O especialista é escolhido pela área. O modelo é escolhido pela dificuldade da tarefa. O [guia operacional para IA](AI-GUIDE.md) inclui o menu inicial, os critérios de escolha e exemplos. Se você abrir o repositório diretamente no Codex, o `AGENTS.md` aponta para esse fluxo. Para instalar em outro projeto, leve também o guia e integre as instruções do `AGENTS.md` às orientações já existentes.
