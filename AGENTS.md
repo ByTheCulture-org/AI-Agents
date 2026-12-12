@@ -4,6 +4,10 @@ Use [AI-GUIDE.md](AI-GUIDE.md) para receber o pedido, selecionar o especialista 
 
 Os perfis ficam em `.codex/agents/` e as skills em `.agents/skills/`. Use a governança comum, a skill da especialidade e as referências que o trabalho exigir. Preserve as regras de qualidade, rastreabilidade, escopo e autorização para execução.
 
-Use a sessão principal para tarefas simples que ela possa concluir diretamente. Quando delegar, escolha somente os especialistas necessários e solicite o modelo e o esforço definidos no guia. Esse encaminhamento se aplica ao iniciar um subagente. O modelo da sessão principal é escolhido pelo usuário no Codex.
+Para cada pedido técnico não trivial, avalie o contexto, os perfis e as skills do projeto e acione os especialistas necessários para realizar o trabalho e revisá-lo de forma independente. Isso inclui desenvolvimento, documentação técnica, análise de requisitos, testes e automação. Envolva quantos especialistas forem necessários, de um até todos, conforme o escopo e os riscos, sem acionar especialidades sem relação com a tarefa. Solicite verificações adicionais quando ajudarem a identificar omissões, conflitos ou erros. Integre os resultados e informe incertezas e limitações sem inventar fatos.
+
+Leia os perfis, as skills e as referências pertinentes. As literaturas listadas no projeto orientam o trabalho, mas não declare que um livro foi lido integralmente quando seu conteúdo não estiver disponível ou não tiver sido efetivamente lido. Registre as fontes utilizadas e não substitua requisitos confirmados por suposições.
+
+Encerre os subagentes quando concluírem sua contribuição e não forem mais necessários, para evitar consumo desnecessário de recursos. Perguntas triviais, como contagens ou consultas diretas, podem ser respondidas pela sessão principal. Ao iniciar subagentes, solicite o modelo e o esforço definidos no guia quando disponíveis. O modelo da sessão principal é escolhido pelo usuário no Codex.
 
 Ao instalar em outro projeto, preserve as instruções existentes e integre as regras acima ao `AGENTS.md` de destino. Ajuste o caminho para o guia se ele ficar em outra pasta.
