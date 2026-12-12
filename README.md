@@ -34,6 +34,18 @@ Cada perfil define uma especialidade e utiliza a governança comum, a skill da �
 
 4. Ao receber o resultado, confira o vínculo entre regra aprovada, caso, resultado observado e evidência.
 
+## Como usar com o Claude Code
+
+1. Copie `.claude/agents/`, `.claude/skills/`, `CLAUDE.md` e `AI-GUIDE.md` para a raiz do projeto de destino, preservando as pastas `references/`. Se o projeto já tiver `CLAUDE.md`, integre as instruções em vez de substituir.
+
+2. Abra o projeto no Claude Code. Os 15 especialistas aparecem como subagentes (`/agents`) e cada um já carrega a governança comum, a skill da área e a de garantia da qualidade.
+
+3. Peça a atividade como no Codex: indique agente, módulo, revisão, fontes aprovadas, ambiente e entrega. A sessão principal escolhe o modelo do subagente (Haiku, Sonnet ou Opus) pela tabela do [guia operacional](AI-GUIDE.md).
+
+4. Para usar as skills no Claude.ai, compacte cada pasta de `.claude/skills/` em um `.zip` e envie na área de Skills das configurações do Claude.ai.
+
+**Manutenção.** Os perfis continuam definidos em `.codex/agents/*.toml` e as skills em `.agents/skills/`. A camada `.claude/` é gerada por `python3 scripts/sync_claude.py` (Python 3.11 ou superior, sem dependências). Rode `python3 scripts/sync_claude.py --check` antes de publicar para confirmar que as duas versões estão iguais.
+
 ## Agentes e exemplos de pedidos
 
 | Agente | Exemplo de pedido |
@@ -156,4 +168,4 @@ O projeto exclui ISTQB, BSTQB e derivados da base metodológica. Consulte a docu
 
 ## Como o Codex escolhe o modelo
 
-O especialista é escolhido pela área. O modelo é escolhido pela dificuldade da tarefa. O [guia operacional para IA](AI-GUIDE.md) inclui o menu inicial, os critérios de escolha e exemplos. Se você abrir o repositório diretamente no Codex, o `AGENTS.md` aponta para esse fluxo. Para instalar em outro projeto, leve também o guia e integre as instruções do `AGENTS.md` às orientações já existentes.
+O especialista é escolhido pela área. O modelo é escolhido pela dificuldade da tarefa. O [guia operacional para IA](AI-GUIDE.md) inclui o menu inicial, os critérios de escolha e exemplos. Se você abrir o repositório diretamente no Codex, o `AGENTS.md` aponta para esse fluxo. No Claude Code, o `CLAUDE.md` faz o mesmo papel. Para instalar em outro projeto, leve também o guia e integre as instruções do `AGENTS.md` às orientações já existentes.
