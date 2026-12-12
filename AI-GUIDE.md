@@ -53,7 +53,7 @@ Só divida o trabalho quando a separação for útil. Por exemplo, se os documen
 - **Automação:** `qa_automacao` e `automate-software-tests`. Inspecione requisitos e casos antes do código. Confirme a ferramenta com a pessoa.
 - **Arquitetura e segurança:** use o perfil técnico pertinente para conferir arquitetura, permissões, tratamento de dados e controles documentados. Relate achados com evidências.
 
-Leia o perfil dos especialistas envolvidos (`.codex/agents/*.toml` no Codex, `.claude/agents/*.md` no Claude), `govern-software-quality`, as skills pertinentes e suas referências. Aplique `assure-software-quality-process` ao escopo. Para planos de teste de sistema, avalie as quinze categorias. Preserve as fontes metodológicas e os métodos definidos no pacote.
+Leia somente o perfil dos especialistas envolvidos (`.codex/agents/*.toml` no Codex, `.claude/agents/*.md` no Claude), `govern-software-quality`, as skills citadas nesses perfis e, das referências, apenas as que a skill indicar para a tarefa. Não leia todos os perfis nem todas as referências, e não abra o acervo de literatura além das páginas apontadas pelo índice. Aplique `assure-software-quality-process` ao escopo. Para planos de teste de sistema, avalie as quinze categorias. Preserve as fontes metodológicas e os métodos definidos no pacote.
 
 Confirme módulo, revisão, fontes aprovadas, escopo e entrega. Para execução, confirme ambiente autorizado, dados, efeitos permitidos e ferramenta quando aplicável. Quando faltar requisito, regra, limite, SLA, massa ou resultado esperado, pergunte e prossiga apenas com o trabalho independente. Prioridade, aceite e certificação cabem aos responsáveis humanos.
 

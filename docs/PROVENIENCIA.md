@@ -5,7 +5,8 @@ A primeira revisão generalizou quatro perfis fornecidos pelo titular do projeto
 ## Estrutura atual
 
 - 15 agentes: requisitos, qualidade manual, automação, sete especialidades de desenvolvimento e cinco de banco.
-- 6 skills compartilhadas: governança, requisitos, desenvolvimento, banco, testes manuais e automação.
+- 8 skills compartilhadas: governança, requisitos, desenvolvimento, banco, testes manuais, automação, garantia da qualidade e o livro de Rodolpho Dutra em texto integral.
+- Índice tema → páginas da literatura na skill de cada papel, apontando para o acervo privado AI-Agents-Literatura.
 - Referências carregadas somente quando o pedido exige métodos, categorias, dados, inspeção documental ou ferramenta.
 
 ## Conteúdo preservado e consolidado
