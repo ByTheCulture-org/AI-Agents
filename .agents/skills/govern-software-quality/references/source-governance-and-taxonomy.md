@@ -8,33 +8,39 @@ Usar como base primária e articulada:
 2. Roger S. Pressman para engenharia de software, desenvolvimento, verificação e validação, integração, arquitetura e tratamento de sistemas legados.
 3. Ian Sommerville para requisitos, regras de negócio, validação, sistemas, evolução, manutenção e confiabilidade.
 4. Rodolpho Dutra, Dominando a Prática de Teste de Software, para aplicação prática, terminologia do projeto, documentação, método do valor limite não numérico, TIUT e operacionalização das categorias.
-5. Barry Boehm somente como complemento autorizado para risco, impacto, custo e decisões econômicas.
+5. Barry Boehm como complemento para risco, impacto, custo e decisões econômicas.
 
-Não usar ISTQB, BSTQB nem materiais derivados deles. Pedir autorização antes de usar outro autor ou obra metodológica. Documentação oficial da tecnologia e da versão efetiva pode ser usada para sintaxe, APIs e execução, mas não substitui a base metodológica.
+Complementares, autorizados somente nos papéis indicados:
+
+6. Boris Beizer, Software Testing Techniques: técnicas de caixa-branca, caminhos, fluxo de dados, domínio e estados (qualidade, automação e desenvolvimento).
+7. Bill Hetzel, The Complete Guide to Software Testing: revisões, teste de requisitos e gestão de testes (qualidade e requisitos).
+8. Lisa Crispin e Janet Gregory, Agile Testing: testes e automação em times ágeis (automação).
+9. Titus Winters, Tom Manshreck e Hyrum Wright, Software Engineering at Google: revisão de código, testes em escala, dependências e manutenção (automação, desenvolvimento e banco).
+10. Mike Cohn, Desenvolvimento de Software com Scrum: histórias de usuário, backlog e estimativa (requisitos).
+11. IEEE Std 730-2026: processos de garantia da qualidade (qualidade e skill de garantia da qualidade).
+12. Philip B. Crosby, Quality Is Free: custo da qualidade (qualidade).
+13. Charles H. Kepner e Benjamin B. Tregoe, The New Rational Manager: análise de problema e causa raiz (qualidade).
+
+Quando um complementar divergir de uma fonte primária, apontar a divergência e seguir a fonte primária. Não usar ISTQB, BSTQB nem materiais derivados deles. Pedir autorização antes de usar outro autor ou obra metodológica, inclusive obras do acervo fora desta lista. Documentação oficial da tecnologia e da versão efetiva pode ser usada para sintaxe, APIs e execução, mas não substitui a base metodológica.
 
 ## Consulta à literatura
 
-O texto integral das obras fica no repositório privado `ByTheCulture-org/AI-Agents-Literatura`, clonado por padrão na pasta irmã `../AI-Agents-Literatura`. Se estiver em outro caminho, usar o caminho informado pelo usuário. Esse conteúdo tem direitos autorais e não pode ser copiado para este repositório, que é público, nem para entregas, além de trechos curtos citados.
+O conhecimento das obras chega aos agentes de duas formas:
 
-A consulta é sob demanda, a cada pedido que dependa de fundamento metodológico. Não carregar o acervo inteiro:
+- O livro de Rodolpho Dutra está integralmente na skill `dutra-software-testing-practice`, carregada pelos agentes de qualidade. Eles não precisam abrir o acervo para esse livro.
+- As demais obras têm um índice tema → páginas na skill de cada papel (seção "Índice da literatura"). O índice só aponta onde ler; ele não é resumo e não substitui o texto.
 
-1. Identificar o tema do pedido e seus termos em português e inglês (ex.: "valor limite" e "boundary value").
-2. Buscar os termos somente nas obras autorizadas: `grep -n -i "<termo>" ../AI-Agents-Literatura/textos/<arquivo>.txt`.
-3. Ler as páginas inteiras onde o tema aparece, delimitadas pelas marcas `[[página N]]`, e não apenas a linha encontrada.
-4. Comparar o que cada autor diz sobre o tema e apontar convergências e divergências.
-5. Citar autor, obra e página do PDF, no formato *Autor, Obra, [[página N]]*.
+O texto integral das demais obras fica no repositório privado `ByTheCulture-org/AI-Agents-Literatura`, clonado por padrão na pasta irmã `../AI-Agents-Literatura`. Se estiver em outro caminho, usar o caminho informado pelo usuário. Esse conteúdo tem direitos autorais e não pode ser copiado para este repositório, que é público, nem para entregas, além de trechos curtos citados.
 
-Arquivos das obras autorizadas em `textos/`:
+Quando o pedido depender de fundamento metodológico:
 
-- Myers: `myers-the-art-of-software-testing-3ed-en.txt` (original, prevalece) e `myers-the-art-of-software-testing-3ed-ptbr.txt`
-- Pressman: `pressman-engenharia-de-software-7ed.txt`
-- Sommerville: `sommerville-engenharia-de-software-10ed.txt`
-- Rodolpho Dutra: `dutra-dominando-a-pratica-de-testes-de-software.txt`
-- Boehm: `boehm-software-engineering-economics.txt` (OCR; conferir tabelas e fórmulas)
+1. Localizar o tema no índice da skill do papel e escolher as obras pertinentes.
+2. Abrir no acervo só as páginas indicadas, lendo cada página inteira entre as marcas `[[página N]]`.
+3. Comparar o que cada autor diz sobre o tema e apontar convergências e divergências.
+4. Citar autor, obra e página do PDF, no formato *Autor, Obra, [[página N]]*.
+5. Se o tema não estiver no índice, buscar os termos em português e inglês só nas obras autorizadas para o papel (`grep -n -i "<termo>" ../AI-Agents-Literatura/textos/<arquivo>.txt`) e ler as páginas encontradas.
 
-O acervo contém outras obras (Beizer, Hetzel, Crispin e Gregory, Crosby, Kepner e Tregoe, Software Engineering at Google, Cohn, IEEE 730, João Ribeiro, Church e materiais do AGES). Elas só podem ser usadas com autorização, como qualquer autor fora da lista acima. A lista completa está no `README.md` do acervo.
-
-Se o acervo não estiver disponível, informar isso, trabalhar sem citação de página e não declarar que a obra foi lida.
+Não carregar o acervo inteiro nem livros inteiros. Pedidos que não dependem de fundamento metodológico dispensam a consulta. Se o acervo não estiver disponível, informar isso, trabalhar sem citação de página e não declarar que a obra foi lida.
 
 ## Regra absoluta de não suposição
 

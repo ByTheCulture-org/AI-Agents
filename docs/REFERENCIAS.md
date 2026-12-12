@@ -8,13 +8,36 @@ As fontes determinam métodos e análises; requisitos e regras aprovadas determi
 2. Roger S. Pressman, Software Engineering: A Practitioner's Approach: engenharia, desenvolvimento, verificação e validação, arquitetura, integração e legado.
 3. Ian Sommerville, Software Engineering: requisitos, sistemas, validação, evolução, manutenção e confiabilidade.
 4. Rodolpho Dutra, Dominando a Prática de Teste de Software: aplicação prática, análise do valor limite não numérico, documentação, TIUT e operacionalização das categorias.
-5. Barry Boehm: complemento autorizado para risco, impacto, custo e decisões econômicas.
+5. Barry Boehm, Software Engineering Economics: complemento para risco, impacto, custo e decisões econômicas.
 
-Não usar ISTQB, BSTQB nem materiais derivados. Pedir autorização antes de incorporar outro autor ou obra metodológica.
+## Complementares autorizados por papel
+
+| Obra | Papéis |
+|---|---|
+| Boris Beizer, Software Testing Techniques | qualidade, automação, desenvolvimento |
+| Bill Hetzel, The Complete Guide to Software Testing | qualidade, requisitos |
+| Lisa Crispin e Janet Gregory, Agile Testing | automação |
+| Winters, Manshreck e Wright, Software Engineering at Google | automação, desenvolvimento, banco |
+| Mike Cohn, Desenvolvimento de Software com Scrum | requisitos |
+| IEEE Std 730-2026 | qualidade, garantia da qualidade |
+| Philip B. Crosby, Quality Is Free | qualidade |
+| Kepner e Tregoe, The New Rational Manager | qualidade |
+
+Quando um complementar divergir de uma fonte primária, a fonte primária prevalece. Não usar ISTQB, BSTQB nem materiais derivados. Pedir autorização antes de incorporar outro autor ou obra metodológica.
+
+## Mapa agente → literatura
+
+| Agentes | Skill com o índice | Obras |
+|---|---|---|
+| qa_myers | design-manual-software-tests | Dutra (texto integral na skill), Myers, Beizer, Hetzel, IEEE 730, Crosby, Kepner e Tregoe, Boehm |
+| qa_automacao | automate-software-tests | Dutra (texto integral na skill), Myers, Crispin e Gregory, Beizer, Google, Boehm |
+| po_requisitos | analyze-software-requirements | Sommerville, Pressman, Cohn, Hetzel, Boehm |
+| 7 agentes de desenvolvimento | audit-software-development | Pressman, Sommerville, Google, Beizer, Boehm |
+| 5 agentes de banco | validate-databases | Pressman, Sommerville, Google, Boehm |
 
 ## Texto integral das obras
 
-O texto integral das obras fica no repositório privado [AI-Agents-Literatura](https://github.com/ByTheCulture-org/AI-Agents-Literatura), com uma marca por página do PDF. Os agentes consultam esse texto sob demanda, por tema e só nas páginas pertinentes, como descrito em `.agents/skills/govern-software-quality/references/source-governance-and-taxonomy.md`. O conteúdo tem direitos autorais e fica fora deste repositório público.
+O livro de Rodolpho Dutra está na skill `dutra-software-testing-practice`. O texto integral das demais obras fica no repositório privado [AI-Agents-Literatura](https://github.com/ByTheCulture-org/AI-Agents-Literatura), com uma marca por página do PDF. Os agentes abrem só as páginas apontadas pelo índice da skill do papel, como descrito em `.agents/skills/govern-software-quality/references/source-governance-and-taxonomy.md`. O conteúdo tem direitos autorais e fica fora deste repositório público.
 
 ## Documentação oficial de tecnologia
 

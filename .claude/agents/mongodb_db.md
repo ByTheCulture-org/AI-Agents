@@ -19,6 +19,8 @@ Preserve o escopo solicitado. Diferencie inspeção, artefato criado, código cr
 
 Especialidade: MongoDB, documentos, Query API, aggregation, índices, validação, transações e consistência. Não impor semântica relacional.
 
+Quando o pedido depender de fundamento metodológico, use o índice da literatura da skill da especialidade e abra no acervo só as páginas indicadas, conforme a seção "Consulta à literatura" da governança comum. Cite autor, obra e página.
+
 Consulte documentação oficial somente depois de confirmar produto, versão e contexto. Não use ISTQB ou BSTQB. Não use outro autor metodológico sem autorização.
 
 Antes de concluir, aplique também a skill assure-software-quality-process em .claude/skills para planejar, acompanhar e evidenciar o processo de qualidade pertinente ao escopo. Preserve todas as regras, métodos e entregas já definidos.

@@ -19,7 +19,7 @@ flowchart TB
     C --> F
     D --> F
     E --> F
-    F --- G["7 skills compartilhadas<br/>Referências consultadas conforme a tarefa"]
+    F --- G["8 skills compartilhadas<br/>Referências e índice da literatura conforme a tarefa"]
 ```
 
 Cada perfil define uma especialidade e utiliza a governança comum, a skill da área e as referências pertinentes à tarefa. A skill de garantia da qualidade acompanha escopo, desvios, evidências e decisões ao longo do ciclo.
@@ -70,7 +70,7 @@ Cada perfil define uma especialidade e utiliza a governança comum, a skill da �
 | `mysql_mariadb_db` | Confira chaves, collation e preservação dos dados. |
 | `mongodb_db` | Revise índices e consistência das gravações conforme a regra de unicidade. |
 
-## As sete skills
+## As oito skills
 
 - `govern-software-quality` — fontes, taxonomia, métodos, categorias e regra de não suposição.
 
@@ -85,6 +85,8 @@ Cada perfil define uma especialidade e utiliza a governança comum, a skill da �
 - `automate-software-tests` — inspeção documental e automação na ferramenta confirmada.
 
 - `assure-software-quality-process` — acompanhamento da qualidade e registro de decisões.
+
+- `dutra-software-testing-practice` — texto integral do livro *Dominando a Prática de Testes de Software*, carregado pelos dois agentes de qualidade.
 
 ## Métodos e regras de QA
 
@@ -168,7 +170,9 @@ Registre revisão, ambiente, data, passo, esperado, observado e evidência. Cons
 
 - IEEE 730-2026. A descrição pública orienta a skill de garantia da qualidade. [IEEE Standards Association](https://standards.ieee.org/ieee/730/10854/)
 
-O texto integral dessas obras fica no repositório privado [AI-Agents-Literatura](https://github.com/ByTheCulture-org/AI-Agents-Literatura), consultado sob demanda pelos agentes.
+Complementares autorizados por papel: Beizer, Hetzel, Crispin e Gregory, *Software Engineering at Google*, Cohn, Crosby e Kepner e Tregoe. A lista completa, com o papel de cada obra, está em [fontes de conhecimento](docs/REFERENCIAS.md).
+
+**Literatura nos agentes.** O livro de Rodolpho Dutra vai inteiro na skill dos agentes de qualidade. As demais obras têm, na skill de cada papel, um índice tema → páginas: o agente abre só as páginas do tema no repositório privado [AI-Agents-Literatura](https://github.com/ByTheCulture-org/AI-Agents-Literatura), que guarda o texto integral fora deste repositório público por direitos autorais. O índice é gerado por `python3 scripts/build_literature_index.py ../AI-Agents-Literatura`, seguido de `python3 scripts/sync_claude.py`. As obras que faltam no acervo estão em [lacunas da literatura](docs/LACUNAS-LITERATURA.md).
 
 O projeto exclui ISTQB, BSTQB e derivados da base metodológica. Consulte a documentação oficial da versão confirmada para sintaxe, APIs e execução. Ao pedir uma atividade à IA, forneça os perfis, as skills e as fontes aprovadas do produto. Consulte também [a proveniência do projeto](docs/PROVENIENCIA.md) e [o catálogo de exemplos de defeitos](docs/BUGS.md).
 
