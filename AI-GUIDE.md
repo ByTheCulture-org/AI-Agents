@@ -20,17 +20,29 @@ Se a pessoa apenas enviar o pacote ou este guia, ou perguntar como começar, res
 
 Escolha o perfil pela especialidade e o modelo pela dificuldade do trabalho. Os 15 perfis continuam disponíveis conforme a atividade. Uma tarefa pode ser concluída na sessão principal. Se precisar delegar, envie ao especialista o objetivo, os arquivos ou trechos pertinentes e a entrega esperada.
 
+### Modelos no Codex
+
 | Trabalho | Modelo solicitado ao iniciar o subagente | Esforço inicial |
 |---|---|---|
 | Localizar documentos, extrair campos e listar regras explícitas | `gpt-6-luna` | `high` |
 | Revisar requisitos, implementar código em um módulo, criar testes ou analisar divergências | `gpt-6.2-sol` | `medium` |
 | Avaliar decisões de arquitetura entre sistemas ou migrações de alto impacto | `gpt-6.2-astra` | `medium` |
 
+### Modelos no Claude
+
+| Trabalho | Modelo solicitado ao iniciar o subagente | Esforço inicial |
+|---|---|---|
+| Localizar documentos, extrair campos e listar regras explícitas | `haiku` | `high` |
+| Revisar requisitos, implementar código em um módulo, criar testes ou analisar divergências | `sonnet` | `medium` |
+| Avaliar decisões de arquitetura entre sistemas ou migrações de alto impacto | `opus` | `medium` |
+
+No Claude Code, a delegação aceita o apelido da família (`haiku`, `sonnet` ou `opus`) e o esforço. Os arquivos de `.claude/agents/` não fixam `model`, então o valor informado na delegação é o que vale. [Subagentes no Claude Code](https://code.claude.com/docs/en/sub-agents)
+
 Use esses valores quando os modelos e a escolha por subagente estiverem disponíveis na sessão. Se a seleção for indisponível, prossiga com o modelo disponível ou herdado. Em outra IA, aplique a mesma lógica às capacidades oferecidas. Informe o modelo efetivamente usado apenas quando puder confirmá-lo.
 
 Mantenha livres os campos de modelo nos perfis de uso misto para permitir essa escolha. No Codex, valores fixados no perfil têm precedência sobre a escolha no momento da delegação. O encaminhamento de subagentes não troca o modelo da sessão principal. [Configuração de subagentes](https://learn.chatgpt.com/docs/agent-configuration/subagents)
 
-Só divida o trabalho quando a separação for útil. Por exemplo, se os documentos estiverem dispersos, Luna pode localizar regras e devolver os trechos relevantes. Sol usa esses trechos para propor os casos. Se o material já estiver organizado, Sol pode fazer a tarefa em uma única etapa. Reserve Astra para a parte difícil que exige análise adicional. Quando dois documentos aprovados entrarem em conflito, peça decisão humana.
+Só divida o trabalho quando a separação for útil. Por exemplo, se os documentos estiverem dispersos, Luna (no Claude, Haiku) pode localizar regras e devolver os trechos relevantes. Sol (Sonnet) usa esses trechos para propor os casos. Se o material já estiver organizado, Sol (Sonnet) pode fazer a tarefa em uma única etapa. Reserve Astra (Opus) para a parte difícil que exige análise adicional. Quando dois documentos aprovados entrarem em conflito, peça decisão humana.
 
 ## Encaminhamento e execução
 
@@ -41,7 +53,7 @@ Só divida o trabalho quando a separação for útil. Por exemplo, se os documen
 - **Automação:** `qa_automacao` e `automate-software-tests`. Inspecione requisitos e casos antes do código. Confirme a ferramenta com a pessoa.
 - **Arquitetura e segurança:** use o perfil técnico pertinente para conferir arquitetura, permissões, tratamento de dados e controles documentados. Relate achados com evidências.
 
-Leia o TOML dos perfis envolvidos, `govern-software-quality`, as skills pertinentes e suas referências. Aplique `assure-software-quality-process` ao escopo. Para planos de teste de sistema, avalie as quinze categorias. Preserve as fontes metodológicas e os métodos definidos no pacote.
+Leia o perfil dos especialistas envolvidos (`.codex/agents/*.toml` no Codex, `.claude/agents/*.md` no Claude), `govern-software-quality`, as skills pertinentes e suas referências. Aplique `assure-software-quality-process` ao escopo. Para planos de teste de sistema, avalie as quinze categorias. Preserve as fontes metodológicas e os métodos definidos no pacote.
 
 Confirme módulo, revisão, fontes aprovadas, escopo e entrega. Para execução, confirme ambiente autorizado, dados, efeitos permitidos e ferramenta quando aplicável. Quando faltar requisito, regra, limite, SLA, massa ou resultado esperado, pergunte e prossiga apenas com o trabalho independente. Prioridade, aceite e certificação cabem aos responsáveis humanos.
 
