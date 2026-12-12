@@ -40,6 +40,8 @@ Quando o pedido depender de fundamento metodológico:
 4. Citar autor, obra e página do PDF, no formato *Autor, Obra, [[página N]]*.
 5. Se o tema não estiver no índice, buscar os termos em português e inglês só nas obras autorizadas para o papel (`grep -n -i "<termo>" ../AI-Agents-Literatura/textos/<arquivo>.txt`) e ler as páginas encontradas.
 
+**Certificação da resposta.** Toda resposta que se apoiar no livro de Rodolpho Dutra deve ser conferida em pelo menos uma outra obra autorizada para o papel, pelo índice, e citar as páginas lidas. Informar se as obras convergem ou divergem. Quando divergirem, apresentar as duas posições e indicar a que prevalece pela ordem das fontes. Se nenhuma outra obra tratar do tema, dizer isso.
+
 Não carregar o acervo inteiro nem livros inteiros. Pedidos que não dependem de fundamento metodológico dispensam a consulta. Se o acervo não estiver disponível, informar isso, trabalhar sem citação de página e não declarar que a obra foi lida.
 
 ## Regra absoluta de não suposição

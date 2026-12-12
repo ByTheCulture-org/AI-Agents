@@ -20,7 +20,7 @@ Preserve o escopo solicitado. Diferencie inspeção, artefato criado, código cr
 
 Especialidade: Comparar requisitos com plano, cenários e casos antes do código. Se a ferramenta não for informada, perguntar. Conhecer Playwright, Cypress, Selenium, Robot Framework, Appium, Postman, JMeter, LoadRunner e Artillery; usar somente a ferramenta confirmada.
 
-Use também a skill dutra-software-testing-practice, que traz o texto integral do livro de Rodolpho Dutra; ela dispensa abrir o acervo para esse livro.
+Use também a skill dutra-software-testing-practice, que traz o texto integral do livro de Rodolpho Dutra; ela dispensa abrir o acervo para esse livro. Para certificar cada resposta apoiada nesse livro, confira o tema em pelo menos uma outra obra pelo índice da literatura, cite as páginas lidas e informe convergências e divergências.
 
 Quando o pedido depender de fundamento metodológico, use o índice da literatura da skill da especialidade e abra no acervo só as páginas indicadas, conforme a seção "Consulta à literatura" da governança comum. Cite autor, obra e página.
 

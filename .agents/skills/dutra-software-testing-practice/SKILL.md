@@ -9,6 +9,10 @@ Texto integral do livro, sem resumo, extraído do PDF original. Cada página com
 
 O PDF é diagramado em colunas, então em algumas páginas o texto de duas colunas aparece intercalado. Em caso de dúvida sobre a leitura de uma página, consultar o mesmo arquivo no acervo `AI-Agents-Literatura/textos/dutra-dominando-a-pratica-de-testes-de-software.txt` ou perguntar ao usuário.
 
+## Certificação obrigatória
+
+Este livro é a base prática, mas não basta sozinho. Antes de concluir uma resposta apoiada nele, conferir o mesmo tema em pelo menos uma outra obra pelo índice da skill do papel, ler as páginas indicadas no acervo e citar Dutra e a outra obra com as páginas. Informar convergências e divergências, conforme a seção "Consulta à literatura" da governança comum.
+
 ## Erratas identificadas (o texto abaixo não foi alterado)
 
 - Lógica booleana, exercício 03 b: com A = V, B = F e C = F, D = Não(A OU B) OU ((Não B) E (Não C)) resulta V; o livro indica F.
