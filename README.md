@@ -28,6 +28,8 @@ Cada perfil define uma especialidade e utiliza a governança comum, a skill da �
 
 1. Copie `.codex/agents/` e `.agents/skills/` para a raiz do projeto de destino, preservando as pastas `references/`.
 
+   Para os agentes citarem as obras por página, clone também o repositório privado [AI-Agents-Literatura](https://github.com/ByTheCulture-org/AI-Agents-Literatura) na pasta ao lado do projeto (`../AI-Agents-Literatura`). Quem não tiver acesso usa os agentes normalmente, sem citação de página.
+
 2. Abra o projeto no Codex e indique agente, módulo, revisão, fontes aprovadas, ambiente e entrega. Para automação, informe a ferramenta.
 
 3. Diga se o pedido é de inspeção, elaboração, implementação ou execução. Confirme o ambiente e os efeitos autorizados.
@@ -37,6 +39,8 @@ Cada perfil define uma especialidade e utiliza a governança comum, a skill da �
 ## Como usar com o Claude Code
 
 1. Copie `.claude/agents/`, `.claude/skills/`, `CLAUDE.md` e `AI-GUIDE.md` para a raiz do projeto de destino, preservando as pastas `references/`. Se o projeto já tiver `CLAUDE.md`, integre as instruções em vez de substituir.
+
+   Para a consulta às obras, clone o [AI-Agents-Literatura](https://github.com/ByTheCulture-org/AI-Agents-Literatura) em `../AI-Agents-Literatura` e abra o Claude Code com `claude --add-dir ../AI-Agents-Literatura`, para que os agentes possam ler essa pasta.
 
 2. Abra o projeto no Claude Code. Os 15 especialistas aparecem como subagentes (`/agents`) e cada um já carrega a governança comum, a skill da área e a de garantia da qualidade.
 
@@ -163,6 +167,8 @@ Registre revisão, ambiente, data, passo, esperado, observado e evidência. Cons
 - Rodolpho Dutra, *Dominando a Prática de Teste de Software*. Referência própria para aplicação prática, terminologia, documentação, AVL não numérico e TIUT. [Fontes do projeto](https://github.com/ByTheCulture-org/AI-Agents/blob/f87cb086c2f0a26a945cad513bcc5d3d9df3f0ed/docs/REFERENCIAS.md)
 
 - IEEE 730-2026. A descrição pública orienta a skill de garantia da qualidade. [IEEE Standards Association](https://standards.ieee.org/ieee/730/10854/)
+
+O texto integral dessas obras fica no repositório privado [AI-Agents-Literatura](https://github.com/ByTheCulture-org/AI-Agents-Literatura), consultado sob demanda pelos agentes.
 
 O projeto exclui ISTQB, BSTQB e derivados da base metodológica. Consulte a documentação oficial da versão confirmada para sintaxe, APIs e execução. Ao pedir uma atividade à IA, forneça os perfis, as skills e as fontes aprovadas do produto. Consulte também [a proveniência do projeto](docs/PROVENIENCIA.md) e [o catálogo de exemplos de defeitos](docs/BUGS.md).
 

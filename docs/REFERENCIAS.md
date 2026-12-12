@@ -12,6 +12,10 @@ As fontes determinam métodos e análises; requisitos e regras aprovadas determi
 
 Não usar ISTQB, BSTQB nem materiais derivados. Pedir autorização antes de incorporar outro autor ou obra metodológica.
 
+## Texto integral das obras
+
+O texto integral das obras fica no repositório privado [AI-Agents-Literatura](https://github.com/ByTheCulture-org/AI-Agents-Literatura), com uma marca por página do PDF. Os agentes consultam esse texto sob demanda, por tema e só nas páginas pertinentes, como descrito em `.agents/skills/govern-software-quality/references/source-governance-and-taxonomy.md`. O conteúdo tem direitos autorais e fica fora deste repositório público.
+
 ## Documentação oficial de tecnologia
 
 Consultar somente a documentação correspondente ao produto e à versão confirmados. Ela serve para sintaxe, APIs e execução; não substitui a metodologia.
